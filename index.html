@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <!-- <h1>ما هي عاصمه مصرالاداريه</h1>
+    <ul>
+        <li>ميت موز</li>
+        <li>المنوفيه</li>
+        <li id="correct">العاصمه الادرايه الجديده</li>
+    </ul>
+    
+    <button class="btn btn-primary " onclick="Add()">On Button</button> -->
+    <div class="container d-flex justify-content-center flex-column pt-3">
+      <table class="table table-dark table-bordered">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Phone</th>
+            <th>Price</th>
+            <th>Phone Qty</th>
+            <th>phone Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div
+        class="d-flex align-items-center  pt-3"
+      >
+        <button class="btn btn-primary" onclick="showPhones()">
+          show phone
+        </button>
+      </div>
+
+      <div class="col-4 shadow rounded d-flex flex-column gap-3 border mt-4 pt-3 p-2">
+        <input id="namePhone"
+          type="text"
+          class="form-control"
+          placeholder="Enter name phone"
+        />
+        <input id="pricePhone"
+          type="number"
+          class="form-control"
+          placeholder="Enter Price phone"
+        />
+        <input id="qtyphone"
+          type="number"
+          class="form-control"
+          placeholder="Enter Qty phone"
+        />
+        <button class="btn btn-success col-12" onclick="addPhone()">Add phone</button>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
