@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
@@ -35,31 +39,70 @@
         </thead>
         <tbody></tbody>
       </table>
-      <div
-        class="d-flex align-items-center  pt-3"
-      >
+      <div class="d-flex align-items-center pt-3">
         <button class="btn btn-primary" onclick="showPhones()">
           show phone
         </button>
       </div>
 
-      <div class="col-4 shadow rounded d-flex flex-column gap-3 border mt-4 pt-3 p-2">
-        <input id="namePhone"
-          type="text"
-          class="form-control"
-          placeholder="Enter name phone"
-        />
-        <input id="pricePhone"
-          type="number"
-          class="form-control"
-          placeholder="Enter Price phone"
-        />
-        <input id="qtyphone"
-          type="number"
-          class="form-control"
-          placeholder="Enter Qty phone"
-        />
-        <button class="btn btn-success col-12" onclick="addPhone()">Add phone</button>
+      <div id="addPhoneData" onclick="OpenModalToAdd()"><button class="btn btn-success mt-3">Add phone</button></div>
+      <div class="MymodalToADD "  onclick=" closModalToAdd()">
+        <div class="contant" onclick="event.stopPropagation()">
+          <div class="d-flex flex-column gap-3 p-3">
+            <h1>Add phone </h1>
+            <input
+              id="namePhone"
+              type="text"
+              class="form-control"
+              placeholder="Enter name phone"
+            />
+            <input
+              id="pricePhone"
+              type="number"
+              class="form-control"
+              placeholder="Enter Price phone"
+            />
+            <input
+              id="qtyphone"
+              type="number"
+              class="form-control"
+              placeholder="Enter Qty phone"
+            />
+            <button class="btn btn-success col-12" onclick="addPhone()">
+              Add phone
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="myModal" onclick="closeModal()">
+        <div
+          onclick="event.stopPropagation()"
+          class="contant d-flex flex-column gap-3 border shadow rounded p-3 animate__animated animate__fadeInUp"
+        >
+          <h1>Edit phone</h1>
+          <input
+            id="namePhoneEdit"
+            type="text"
+            class="form-control"
+            placeholder="Enter name phone"
+          />
+          <input
+            id="pricePhoneEdit"
+            type="number"
+            class="form-control"
+            placeholder="Enter Price phone"
+          />
+          <input
+            id="qtyphoneEdit"
+            type="number"
+            class="form-control"
+            placeholder="Enter Qty phone"
+          />
+          <button class="btn btn-primary col-12" onclick="Editphone()">
+            Save phone data
+          </button>
+        </div>
       </div>
     </div>
 
